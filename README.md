@@ -11,6 +11,7 @@ This repository will serve as your workspace throughout the entire training. Fol
 
 You will use this repository locally for the rest of the training, so it is crucial to follow the instructions to import the repository to your machine. We will guide you step by step in the "Using GitHub for Collaborative Research" training, but the instructions are also provided below in case you miss any part.
 
+New change
 
 ## Using GitHub for Collaborative Research Training
 
